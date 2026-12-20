@@ -38,10 +38,10 @@ curves in products of the same module.
 ## The theorem
 
 Let $C \supseteq k$ be algebraically closed, and let $\mathfrak{p}$ be a prime
-ideal of $C\llbracket X_1, \ldots, X_n\rrbracket$. Put
+ideal of $C[[X_1, \ldots, X_n]]$. Put
 
 $$
-S = C\llbracket X_1, \ldots, X_n\rrbracket / \mathfrak{p},
+S = C[[X_1, \ldots, X_n]] / \mathfrak{p},
 \qquad x_i = X_i \bmod \mathfrak{p}.
 $$
 
@@ -54,7 +54,7 @@ $$
 
 Equivalently, for every natural number $d \leq \dim S$, one can choose $n+d$ of the
 $2n$ graph coordinates $x_i, e_C(x_i)$ that are algebraically independent over $C$ in
-$\operatorname{Frac}(S)$. Taking $d = \dim S$ gives the displayed inequality.
+the fraction field of $S$. Taking $d = \dim S$ gives the displayed inequality.
 For $n=1$ and $\mathfrak{p}=(0)$, it says that $X_1$ and $e_C(X_1)$ are algebraically
 independent over $C$.
 
