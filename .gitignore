@@ -1,0 +1,13 @@
+## macOS
+.DS_Store
+
+## Lake build output and caches
+.lake/
+.cache/
+
+## Editors
+.vscode/
+.idea/
+*.swp
+*~
+

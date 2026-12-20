@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  If you use this formalization, please cite it as below.
+type: software
+title: "Ax–Schanuel for the Carlitz Exponential"
+abstract: >-
+  A Lean 4 / Mathlib proof of the formal Ax–Schanuel inequality for the ordinary
+  Carlitz exponential. Let q be a prime power, k = F_q(θ), and C an algebraically closed
+  extension of k. For a prime ideal p of C[[X_1,...,X_n]] with S = C[[X_1,...,X_n]]/p and
+  x_i = X_i mod p, if x_1,...,x_n are linearly independent over k, then
+  trdeg_C C(x_1,...,x_n,E(x_1),...,E(x_n)) >= n + dim S, where E is the Carlitz exponential.
+  The proof is unconditional, including the function-field Chebotarev prime count. No sorry
+  occurs in the development and only standard axioms are used.
+authors:
+  - given-names: Aleksandar
+    family-names: Todorov
+    orcid: "https://orcid.org/0009-0004-3669-7521"
+version: "0.1.0"
+date-released: "2026-12-19"
+license: Apache-2.0
+repository-code: "https://github.com/atodorov284/carlitz-ax-schanuel"
+url: "https://github.com/atodorov284/carlitz-ax-schanuel"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - Carlitz module
+  - Drinfeld modules
+  - transcendence
+  - function fields
+  - Carlitz exponential
+  - Ax–Schanuel

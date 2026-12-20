@@ -1,0 +1,109 @@
+# Metadata for the Palomar registry (formalization.yaml v0.4).
+# Palomar admits only humans in project.authors and project.responsible_maintainers;
+# the AI systems that wrote the Lean code are credited under automation.methods.
+version: "v0.4"
+
+project:
+  name: "Ax–Schanuel for the Carlitz Exponential"
+  description: |-
+    Let q be a prime power, let k = F_q(θ) be the rational function field over the finite field F_q, and let C be an algebraically closed extension of k. Let p be a prime ideal of C[[X_1,...,X_n]], put S = C[[X_1,...,X_n]]/p, and write x_i = X_i mod p. The Carlitz exponential is the additive formal power series e_C(z) = sum_{h>=0} D_h^{-1} z^{q^h}, with Carlitz factorials D_h.
+
+    This development proves formal Ax–Schanuel for the ordinary Carlitz exponential. If x_1,...,x_n are linearly independent over k, then trdeg_C C(x_1,...,x_n,e_C(x_1),...,e_C(x_n)) >= n + dim S. Equivalently, for every h <= dim S, among the 2n graph coordinates x_i, e_C(x_i) there are n+h that are algebraically independent over C in Frac(S). The prime quotient S may be singular, and q may be a power of any prime. The expression e_C(x_i) denotes the image of the coefficientwise formal series e_C(X_i) in S.
+
+    The proof is unconditional. The required function-field Chebotarev prime count is also proved in this development (in the Chebotarev modules, using a twist, curve zeta point counts and the pinned Tau Ceti library). There is no sorry in the development and the main theorem uses only the standard axioms propext, Classical.choice and Quot.sound.
+  authors:
+    - "Aleksandar Todorov"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksandar Todorov"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11J93"   # Transcendence theory of Drinfeld and t-modules
+    - "11J85"   # Algebraic independence; Gelfond's method
+    - "11G09"   # Drinfeld modules; higher-dimensional motives, etc.
+    - "03B35"   # Mechanization of proofs and logical operations
+
+sources:
+  - title: "Formal Ax–Schanuel for the Carlitz exponential"
+    type: "original-proof"
+    relationship: "other"
+    note: "The theorem and proof are presented in this repository."
+  - title: "On Schanuel’s conjectures"
+    authors:
+      - "James Ax"
+    id: "doi:10.2307/1970774"
+    type: "paper"
+    relationship: "background"
+  - title: "Positive characteristic Ax–Schanuel"
+    authors:
+      - "Piotr Kowalski"
+    id: "doi:10.2140/mt.2024.3.685"
+    type: "paper"
+    relationship: "background"
+  - title: "Ax–Schanuel for the Drinfeld j-function"
+    authors:
+      - "Gal Binyamini"
+      - "Dmitry Novikov"
+      - "Francesco Maria Saettone"
+    id: "arXiv:2609.37595"
+    type: "paper"
+    relationship: "background"
+  - title: "Unlikely intersections for curves in products of Carlitz modules"
+    authors:
+      - "W. Dale Brownawell"
+      - "David Masser"
+    id: "doi:10.1007/s00209-022-03039-y"
+    type: "paper"
+    relationship: "background"
+
+status:
+  scope: >-
+    Formal Ax–Schanuel for the ordinary Carlitz exponential, proved unconditionally
+    for prime quotients of finite-variable formal power series rings. The function-field
+    Chebotarev prime count used in the proof is established in the Chebotarev modules.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "CarlitzAxSchanuel.carlitz_ax_schanuel"
+      file: "CarlitzAxSchanuel/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Claude Opus 5.5 (Anthropic)"
+      framework: "Claude Code"
+      prompting_notes: >-
+        Proof development, review, integration and assembly of the theorem, under human
+        direction.
+  notes: >-
+    All Lean code was written by AI agents and checked by the Lean kernel. The author
+    reviewed and revised the development and assumes full responsibility for its content.
+
+fidelity:
+  divergences: >-
+    The Lean definitions use formal power series over RatFunc Fq with θ = X and define the
+    Carlitz exponential coefficientwise by expCoeff (D_a^{-1} in degree q^a), matching the
+    mathematical definition. The theorem is stated in the finite-subset form: for every
+    h <= dim S, n + h graph coordinates are algebraically independent over C. The
+    function-field Chebotarev prime count is proved in the Chebotarev modules using a twist
+    and curve zeta point counts.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    The theorem statement was reviewed by an independent agent session (2026-12-17).
+    The unconditional theorem and the Chebotarev assembly were reviewed and merged by the
+    development owner; the library was checked with lake build, an axiom audit printing only
+    propext, Classical.choice and Quot.sound, and the local Challenge/Solution comparison.
+    No human review independent of the author has been performed.
