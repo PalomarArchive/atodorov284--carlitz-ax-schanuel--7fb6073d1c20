@@ -1,7 +1,7 @@
 {
-  "title": "Ax–Schanuel for the Carlitz Exponential",
+  "title": "Ax-Schanuel for the Carlitz Exponential",
   "upload_type": "software",
-  "description": "<p>Let q be a prime power, let F_q be the finite field with q elements, and let k = F_q(θ). This repository proves the formal Ax–Schanuel inequality for the ordinary Carlitz exponential in Lean 4 / Mathlib. For a prime ideal p of C[[X_1,...,X_n]] over an algebraically closed extension C of k, with S = C[[X_1,...,X_n]]/p and x_i = X_i mod p, if the inputs x_1,...,x_n are linearly independent over k then trdeg_C C(x_1,...,x_n,E(x_1),...,E(x_n)) >= n + dim S, where E is the Carlitz exponential.</p><p>The proof is unconditional, including the function-field Chebotarev prime count. There is no sorry in the development and the main theorem depends only on propext, Classical.choice and Quot.sound.</p>",
+  "description": "<p>We prove a formal Ax-Schanuel inequality for the Carlitz exponential $e_C$ for every prime power $q$. Let $k=\\mathbb{F}_q(\\theta)$, let $C$ be an algebraically closed extension of $k$, and let $S=C[[X_1,\\ldots,X_n]]/\\mathfrak{p}$ for a prime ideal $\\mathfrak{p}$. Write $x_i$ for the image of $X_i$ in $S$ and $e_C(x_i)$ for the image of the formal series $e_C(X_i)$. If $x_1,\\ldots,x_n$ are linearly independent over $k$, then</p><p>$$ \\mathrm{trdeg}_C C\\bigl(x_1,\\ldots,x_n,e_C(x_1),\\ldots,e_C(x_n)\\bigr) \\geq n+\\dim S. $$</p><p>The proof reduces the inequality to a rank condition on matrices of Frobenius operators. We establish this condition by separating principal parts at primes of large degree, using a function-field Chebotarev lower bound. The theorem is fully formalized in Lean 4.</p>",
   "creators": [
     {
       "name": "Todorov, Aleksandar",
@@ -18,7 +18,7 @@
     "transcendence",
     "function fields",
     "Carlitz exponential",
-    "Ax–Schanuel",
+    "Ax-Schanuel",
     "Chebotarev"
   ],
   "related_identifiers": [
