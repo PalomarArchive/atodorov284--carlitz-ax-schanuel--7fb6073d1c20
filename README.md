@@ -1,13 +1,16 @@
-# Ax–Schanuel for the Carlitz Exponential
+# Ax-Schanuel for the Carlitz Exponential
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](https://opensource.org/licenses/Apache-2.0)
 
-This repository contains a Lean 4 / Mathlib formalization of the Ax–Schanuel
+This repository contains a Lean 4 / Mathlib formalization of the Ax-Schanuel
 inequality for the ordinary Carlitz exponential.
 
 The proof is unconditional under the hypotheses below. Lean verifies the main theorem
 using only `propext`, `Classical.choice`, and `Quot.sound`. The proof development
 contains no `sorry`.
+
+The formalization was machine-verified at commit `cf6b83a` and registered in
+[Palomar as entry PALOMAR-2026-12-20-000106, version 1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000106&version=1).
 
 ## Motivation
 
@@ -26,11 +29,11 @@ $$
 
 where $D_h \in A$ are the Carlitz factorials. The Carlitz module is the simplest
 Drinfeld module. Kowalski (2024, §3) surveys earlier transcendence results for
-Drinfeld exponentials and notes the absence of a full Ax–Schanuel theorem for
-them at the time. Binyamini et al. (2026) prove an Ax–Schanuel theorem for the
+Drinfeld exponentials and notes the absence of a full Ax-Schanuel theorem for
+them at the time. Binyamini et al. (2026) prove an Ax-Schanuel theorem for the
 Drinfeld modular $j$-function in odd characteristic.
 
-The result here gives a formal Ax–Schanuel bound for the Carlitz exponential in
+The result here gives a formal Ax-Schanuel bound for the Carlitz exponential in
 every positive characteristic. It controls algebraic relations on the graph of
 the exponential. Brownawell and Masser (2022) study unlikely intersections for
 curves in products of the same module.
@@ -82,10 +85,10 @@ lake env lean scripts/PrintAxioms.lean
 
 ## References
 
-- Ax, J. (1971). On Schanuel’s conjectures. *Annals of Mathematics, 93*(2), 252–268. [doi:10.2307/1970774](https://doi.org/10.2307/1970774)
-- Binyamini, G., Novikov, D., & Saettone, F. M. (2026). *Ax–Schanuel for the Drinfeld $j$-function* [Preprint]. arXiv. [arXiv:2609.37595](https://arxiv.org/abs/2609.37595)
-- Brownawell, W. D., & Masser, D. (2022). Unlikely intersections for curves in products of Carlitz modules. *Mathematische Zeitschrift, 302*(1), 1–45. [doi:10.1007/s00209-022-03039-y](https://doi.org/10.1007/s00209-022-03039-y)
-- Kowalski, P. (2024). Positive characteristic Ax–Schanuel. *Model Theory, 3*(2), 685–700. [doi:10.2140/mt.2024.3.685](https://doi.org/10.2140/mt.2024.3.685)
+- Ax, J. (1971). On Schanuel’s conjectures. *Annals of Mathematics, 93*(2), 252-268. [doi:10.2307/1970774](https://doi.org/10.2307/1970774)
+- Binyamini, G., Novikov, D., & Saettone, F. M. (2026). *Ax-Schanuel for the Drinfeld $j$-function* [Preprint]. arXiv. [arXiv:2609.37595](https://arxiv.org/abs/2609.37595)
+- Brownawell, W. D., & Masser, D. (2022). Unlikely intersections for curves in products of Carlitz modules. *Mathematische Zeitschrift, 302*(1), 1-45. [doi:10.1007/s00209-022-03039-y](https://doi.org/10.1007/s00209-022-03039-y)
+- Kowalski, P. (2024). Positive characteristic Ax-Schanuel. *Model Theory, 3*(2), 685-700. [doi:10.2140/mt.2024.3.685](https://doi.org/10.2140/mt.2024.3.685)
 
 ## Citation and license
 
