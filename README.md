@@ -1,6 +1,8 @@
 # Ax-Schanuel for the Carlitz Exponential
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25477399.svg)](https://doi.org/10.5281/zenodo.25477399)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-20-000106.svg)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000106&version=1)
 
 This repository contains a Lean 4 / Mathlib formalization of the Ax-Schanuel
 inequality for the ordinary Carlitz exponential.
