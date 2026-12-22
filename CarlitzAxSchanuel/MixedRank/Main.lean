@@ -9,7 +9,7 @@ public import CarlitzAxSchanuel.Chebotarev.FrobeniusCountCofinal
 @[expose] public section
 
 /-!
-# Formal Ax–Schanuel for mixed ranks and coefficient hyperderivatives
+# Formal Ax-Schanuel for mixed ranks and coefficient hyperderivatives
 
 Fix finitely many distinct positive ranks `r_i`, and for each rank the exponential series
 `E_{r_i,j}(X) = ∑_a ∂^{[j]}(D_{r_i,a}⁻¹) X^{q^{r_i a}}` for `0 ≤ j ≤ J_i`, where `∂^{[j]}` is the
@@ -37,7 +37,7 @@ theorem carlitz_blockRankCondition
   carlitz_blockRankCondition_of_cofinalCount (Fq := Fq) (C := C) B p hp
     (Chebotarev.frobeniusCountCofinalAll Fq)
 
-/-- **Formal Ax–Schanuel, mixed ranks, independent blocks.**
+/-- **Formal Ax-Schanuel, mixed ranks, independent blocks.**
 
 Let `C ⊇ k = 𝔽_q(θ)` be algebraically closed, `𝔭` a prime of `C⟦X₁,…,X_N⟧` (one variable for
 each input coordinate of the blocks `B`) and `S = C⟦X⟧ ⧸ 𝔭`. If the inputs of every block `i`
@@ -65,7 +65,7 @@ theorem carlitz_ax_schanuel_mixed_of_linearIndependent
   exact mixed_of_linearIndependent_of_rankCondition (Fq := Fq) B p rfl
     (carlitz_blockRankCondition (Fq := Fq) (C := C) B p rfl) 𝔭 hx h hh
 
-/-- **Formal Ax–Schanuel, mixed ranks and coefficient hyperderivatives.**
+/-- **Formal Ax-Schanuel, mixed ranks and coefficient hyperderivatives.**
 
 The same setting with no independence hypothesis. With the block ranks
 `ρ_i = dim_{k_{r_i}} Span_{k_{r_i}}(x_{i,1},…,x_{i,n_i})`, for every `h ≤ dim S` there are

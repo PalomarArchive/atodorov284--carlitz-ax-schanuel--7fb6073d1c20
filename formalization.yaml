@@ -4,11 +4,11 @@
 version: "v0.4"
 
 project:
-  name: "Ax–Schanuel for the Carlitz Exponential"
+  name: "Ax-Schanuel for the Carlitz Exponential"
   description: |-
     Let q be a prime power, let k = F_q(θ) be the rational function field over the finite field F_q, and let C be an algebraically closed extension of k. Let p be a prime ideal of C[[X_1,...,X_N]], put S = C[[X_1,...,X_N]]/p, and write x_i = X_i mod p. The Carlitz exponential is the additive formal power series e_C(z) = sum_{h>=0} D_h^{-1} z^{q^h}, with Carlitz factorials D_h.
 
-    Theorem 1 (formal Ax–Schanuel for the Carlitz exponential): if x_1,...,x_n are linearly independent over k, then trdeg_C C(x_1,...,x_n,e_C(x_1),...,e_C(x_n)) >= n + dim S.
+    Theorem 1 (formal Ax-Schanuel for the Carlitz exponential): if x_1,...,x_n are linearly independent over k, then trdeg_C C(x_1,...,x_n,e_C(x_1),...,e_C(x_n)) >= n + dim S.
 
     Theorem 2 (mixed ranks and hyperderivatives): for distinct positive integers r_1,...,r_m, let E_{r,j}(z) = sum_a ∂^{[j]}(D_{r,a}^{-1}) z^{q^{ra}}, where D_{r,a} are the Carlitz factorials for q^r (so E_{r,0} is the exponential of the Drinfeld module θX + X^{q^r}) and ∂^{[j]} is the j-th hyperderivative in θ. Split the coordinates into blocks x_{i,1},...,x_{i,n_i}, fix J_i >= 0, and let ρ_i be the dimension of the span of block i over k_{r_i} = F_{q^{r_i}}(θ). Then the transcendence degree over C of all x_{i,ν} and E_{r_i,j}(x_{i,ν}) (0 <= j <= J_i) is at least dim S + sum_i (J_i+1) ρ_i.
 
@@ -29,7 +29,7 @@ classification:
     - "03B35"   # Mechanization of proofs and logical operations
 
 sources:
-  - title: "Ax–Schanuel for the Carlitz exponential"
+  - title: "Ax-Schanuel for the Carlitz exponential"
     type: "original-proof"
     relationship: "other"
     note: "The theorem and proof are presented in this repository."
@@ -39,13 +39,13 @@ sources:
     id: "doi:10.2307/1970774"
     type: "paper"
     relationship: "background"
-  - title: "Positive characteristic Ax–Schanuel"
+  - title: "Positive characteristic Ax-Schanuel"
     authors:
       - "Piotr Kowalski"
     id: "doi:10.2140/mt.2024.3.685"
     type: "paper"
     relationship: "background"
-  - title: "Ax–Schanuel for the Drinfeld j-function"
+  - title: "Ax-Schanuel for the Drinfeld j-function"
     authors:
       - "Gal Binyamini"
       - "Dmitry Novikov"
@@ -63,7 +63,7 @@ sources:
 
 status:
   scope: >-
-    Formal Ax–Schanuel for the Carlitz exponential, and for the exponentials of the Drinfeld
+    Formal Ax-Schanuel for the Carlitz exponential, and for the exponentials of the Drinfeld
     modules θX + X^{q^r} of several ranks r together with their hyperderivatives in θ,
     proved unconditionally for prime quotients of finite-variable formal power series rings.
     The function-field Chebotarev prime count used in the proof is established in the

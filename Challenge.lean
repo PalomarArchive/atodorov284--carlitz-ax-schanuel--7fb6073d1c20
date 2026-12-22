@@ -5,7 +5,7 @@ public import Mathlib
 @[expose] public section
 
 /-!
-# Challenge: formal Ax–Schanuel for the Carlitz exponential
+# Challenge: formal Ax-Schanuel for the Carlitz exponential
 
 This file is the statement a reader should audit. It imports only Mathlib, restates verbatim
 every definition that the main theorems mention, and states the main theorems with `sorry`.
@@ -131,7 +131,7 @@ namespace CarlitzAxSchanuel
 
 variable {Fq : Type*} [Field Fq] [Fintype Fq]
 
-/-- **Formal Ax–Schanuel for the Carlitz exponential.**
+/-- **Formal Ax-Schanuel for the Carlitz exponential.**
 
 Let `C ⊇ k` be algebraically closed and `𝔭` a prime of `C⟦X₁,…,Xₙ⟧`, with `S = C⟦X⟧ ⧸ 𝔭`.
 If the inputs `x₁,…,xₙ` are linearly independent over `k` and `h ≤ dim S`, then among the
@@ -341,7 +341,7 @@ namespace CarlitzAxSchanuel
 
 variable {Fq : Type*} [Field Fq] [Fintype Fq]
 
-/-- **Formal Ax–Schanuel, mixed ranks, independent blocks.**
+/-- **Formal Ax-Schanuel, mixed ranks, independent blocks.**
 
 Let `C ⊇ k = 𝔽_q(θ)` be algebraically closed, `𝔭` a prime of `C⟦X₁,…,X_N⟧` (one variable for
 each input coordinate of the blocks `B`) and `S = C⟦X⟧ ⧸ 𝔭`. If the inputs of every block `i`
@@ -362,7 +362,7 @@ theorem carlitz_ax_schanuel_mixed_of_linearIndependent
       AlgebraicIndependent C (fun j : s => graphBlock (Fq := Fq) B 𝔭 j.1) := by
   sorry
 
-/-- **Formal Ax–Schanuel, mixed ranks and coefficient hyperderivatives.**
+/-- **Formal Ax-Schanuel, mixed ranks and coefficient hyperderivatives.**
 
 The same setting with no independence hypothesis. With the block ranks
 `ρ_i = dim_{k_{r_i}} Span_{k_{r_i}}(x_{i,1},…,x_{i,n_i})`, for every `h ≤ dim S` there are

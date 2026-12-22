@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: >-
   If you use this formalization, please cite it as below.
 type: software
-title: "Ax–Schanuel for the Carlitz Exponential"
+title: "Ax-Schanuel for the Carlitz Exponential"
 abstract: >-
-  A Lean 4 / Mathlib proof of formal Ax–Schanuel theorems for the Carlitz exponential and
+  A Lean 4 / Mathlib proof of formal Ax-Schanuel theorems for the Carlitz exponential and
   for the exponentials of the Drinfeld modules θX + X^{q^r} of several ranks r, together with
   their hyperderivatives in θ. Let q be a prime power, k = F_q(θ), and C an algebraically
   closed extension of k. For a prime ideal p of C[[X_1,...,X_n]] with S = C[[X_1,...,X_n]]/p
@@ -32,4 +32,4 @@ keywords:
   - transcendence
   - function fields
   - Carlitz exponential
-  - Ax–Schanuel
+  - Ax-Schanuel
