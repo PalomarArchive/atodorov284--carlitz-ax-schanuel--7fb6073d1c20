@@ -2,7 +2,9 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "CarlitzAxSchanuel.carlitz_ax_schanuel"
+    "CarlitzAxSchanuel.carlitz_ax_schanuel",
+    "CarlitzAxSchanuel.carlitz_ax_schanuel_mixed",
+    "CarlitzAxSchanuel.carlitz_ax_schanuel_mixed_of_linearIndependent"
   ],
   "definition_names": [],
   "permitted_axioms": [

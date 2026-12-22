@@ -4,19 +4,22 @@ message: >-
 type: software
 title: "Ax–Schanuel for the Carlitz Exponential"
 abstract: >-
-  A Lean 4 / Mathlib proof of the formal Ax–Schanuel inequality for the ordinary
-  Carlitz exponential. Let q be a prime power, k = F_q(θ), and C an algebraically closed
-  extension of k. For a prime ideal p of C[[X_1,...,X_n]] with S = C[[X_1,...,X_n]]/p and
-  x_i = X_i mod p, if x_1,...,x_n are linearly independent over k, then
-  trdeg_C C(x_1,...,x_n,E(x_1),...,E(x_n)) >= n + dim S, where E is the Carlitz exponential.
-  The proof is unconditional, including the function-field Chebotarev prime count. No sorry
-  occurs in the development and only standard axioms are used.
+  A Lean 4 / Mathlib proof of formal Ax–Schanuel theorems for the Carlitz exponential and
+  for the exponentials of the Drinfeld modules θX + X^{q^r} of several ranks r, together with
+  their hyperderivatives in θ. Let q be a prime power, k = F_q(θ), and C an algebraically
+  closed extension of k. For a prime ideal p of C[[X_1,...,X_n]] with S = C[[X_1,...,X_n]]/p
+  and x_i = X_i mod p, if x_1,...,x_n are linearly independent over k, then
+  trdeg_C C(x_1,...,x_n,e_C(x_1),...,e_C(x_n)) >= n + dim S. The mixed-rank theorem gives
+  the lower bound dim S + sum_i (J_i+1) ρ_i, where ρ_i is the rank of the i-th block of
+  coordinates over F_{q^{r_i}}(θ) and J_i the highest hyperderivative order. The proofs are
+  unconditional, including the function-field Chebotarev prime count. No sorry occurs in
+  the development and only standard axioms are used.
 authors:
   - given-names: Aleksandar
     family-names: Todorov
     orcid: "https://orcid.org/0009-0004-3669-7521"
-version: "0.1.0"
-date-released: "2026-12-19"
+version: "0.2.0"
+date-released: "2026-12-22"
 license: Apache-2.0
 repository-code: "https://github.com/atodorov284/carlitz-ax-schanuel"
 url: "https://github.com/atodorov284/carlitz-ax-schanuel"

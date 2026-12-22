@@ -6,11 +6,13 @@ version: "v0.4"
 project:
   name: "Ax–Schanuel for the Carlitz Exponential"
   description: |-
-    Let q be a prime power, let k = F_q(θ) be the rational function field over the finite field F_q, and let C be an algebraically closed extension of k. Let p be a prime ideal of C[[X_1,...,X_n]], put S = C[[X_1,...,X_n]]/p, and write x_i = X_i mod p. The Carlitz exponential is the additive formal power series e_C(z) = sum_{h>=0} D_h^{-1} z^{q^h}, with Carlitz factorials D_h.
+    Let q be a prime power, let k = F_q(θ) be the rational function field over the finite field F_q, and let C be an algebraically closed extension of k. Let p be a prime ideal of C[[X_1,...,X_N]], put S = C[[X_1,...,X_N]]/p, and write x_i = X_i mod p. The Carlitz exponential is the additive formal power series e_C(z) = sum_{h>=0} D_h^{-1} z^{q^h}, with Carlitz factorials D_h.
 
-    This development proves formal Ax–Schanuel for the ordinary Carlitz exponential. If x_1,...,x_n are linearly independent over k, then trdeg_C C(x_1,...,x_n,e_C(x_1),...,e_C(x_n)) >= n + dim S. Equivalently, for every h <= dim S, among the 2n graph coordinates x_i, e_C(x_i) there are n+h that are algebraically independent over C in Frac(S). The prime quotient S may be singular, and q may be a power of any prime. The expression e_C(x_i) denotes the image of the coefficientwise formal series e_C(X_i) in S.
+    Theorem 1 (formal Ax–Schanuel for the Carlitz exponential): if x_1,...,x_n are linearly independent over k, then trdeg_C C(x_1,...,x_n,e_C(x_1),...,e_C(x_n)) >= n + dim S.
 
-    The proof is unconditional. The required function-field Chebotarev prime count is also proved in this development (in the Chebotarev modules, using a twist, curve zeta point counts and the pinned Tau Ceti library). There is no sorry in the development and the main theorem uses only the standard axioms propext, Classical.choice and Quot.sound.
+    Theorem 2 (mixed ranks and hyperderivatives): for distinct positive integers r_1,...,r_m, let E_{r,j}(z) = sum_a ∂^{[j]}(D_{r,a}^{-1}) z^{q^{ra}}, where D_{r,a} are the Carlitz factorials for q^r (so E_{r,0} is the exponential of the Drinfeld module θX + X^{q^r}) and ∂^{[j]} is the j-th hyperderivative in θ. Split the coordinates into blocks x_{i,1},...,x_{i,n_i}, fix J_i >= 0, and let ρ_i be the dimension of the span of block i over k_{r_i} = F_{q^{r_i}}(θ). Then the transcendence degree over C of all x_{i,ν} and E_{r_i,j}(x_{i,ν}) (0 <= j <= J_i) is at least dim S + sum_i (J_i+1) ρ_i.
+
+    Both theorems are stated in the finite-subset form: for every h <= dim S, the corresponding number of graph coordinates are algebraically independent over C in Frac(S). The proofs are unconditional: the function-field Chebotarev prime count they need is proved in the Chebotarev modules (using a twist, curve zeta point counts and the pinned Tau Ceti library). There is no sorry in the development and the main theorems use only the standard axioms propext, Classical.choice and Quot.sound.
   authors:
     - "Aleksandar Todorov"
   license: "Apache-2.0"
@@ -27,7 +29,7 @@ classification:
     - "03B35"   # Mechanization of proofs and logical operations
 
 sources:
-  - title: "Formal Ax–Schanuel for the Carlitz exponential"
+  - title: "Ax–Schanuel for the Carlitz exponential"
     type: "original-proof"
     relationship: "other"
     note: "The theorem and proof are presented in this repository."
@@ -61,9 +63,11 @@ sources:
 
 status:
   scope: >-
-    Formal Ax–Schanuel for the ordinary Carlitz exponential, proved unconditionally
-    for prime quotients of finite-variable formal power series rings. The function-field
-    Chebotarev prime count used in the proof is established in the Chebotarev modules.
+    Formal Ax–Schanuel for the Carlitz exponential, and for the exponentials of the Drinfeld
+    modules θX + X^{q^r} of several ranks r together with their hyperderivatives in θ,
+    proved unconditionally for prime quotients of finite-variable formal power series rings.
+    The function-field Chebotarev prime count used in the proof is established in the
+    Chebotarev modules.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -73,6 +77,16 @@ status:
   main_results:
     - declaration: "CarlitzAxSchanuel.carlitz_ax_schanuel"
       file: "CarlitzAxSchanuel/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "CarlitzAxSchanuel.carlitz_ax_schanuel_mixed"
+      file: "CarlitzAxSchanuel/MixedRank/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "CarlitzAxSchanuel.carlitz_ax_schanuel_mixed_of_linearIndependent"
+      file: "CarlitzAxSchanuel/MixedRank/Main.lean"
       sorry_count: 0
       axioms: ["propext", "Classical.choice", "Quot.sound"]
       comparator_config: "comparator.json"
@@ -97,7 +111,12 @@ fidelity:
     mathematical definition. The theorem is stated in the finite-subset form: for every
     h <= dim S, n + h graph coordinates are algebraically independent over C. The
     function-field Chebotarev prime count is proved in the Chebotarev modules using a twist
-    and curve zeta point counts.
+    and curve zeta point counts. For several ranks, the subfield k_r = F_{q^r}(θ) of Frac(S) is
+    defined as the subfield generated by k and the roots of X^{q^r} - X; the hyperderivatives
+    are defined as the Taylor coefficients of c(θ + Z); the blocks are encoded by the structure
+    Blocks, and the coordinates of S are indexed by the block inputs. The single-rank theorem
+    is stated and proved separately with the classical Carlitz exponential, not derived from
+    the mixed-rank statement.
 
 review:
   status: "agent-reviewed"
@@ -106,4 +125,7 @@ review:
     The unconditional theorem and the Chebotarev assembly were reviewed and merged by the
     development owner; the library was checked with lake build, an axiom audit printing only
     propext, Classical.choice and Quot.sound, and the local Challenge/Solution comparison.
-    No human review independent of the author has been performed.
+    The mixed-rank theorem was reviewed by an independent agent session against the
+    manuscript (2026-12-21; no mathematical gaps found), and its modules were replayed with
+    leanchecker before being imported into this repository. No human review independent of
+    the author has been performed.

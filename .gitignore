@@ -11,3 +11,6 @@
 *.swp
 *~
 
+
+# Manuscript drafts, literature notes and reviews (local only)
+paper/
